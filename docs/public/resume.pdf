@@ -1,0 +1,49 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /Resources << /Font << /F1 4 0 R /F2 5 0 R >> >> /MediaBox [0 0 612 792] /Contents 6 0 R >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>
+endobj
+5 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+6 0 obj
+<< /Length 1040 >>
+stream
+BT /F1 20 Tf 72 760 Td (Jordan Rivers) Tj ET
+BT /F2 11 Tf 72 730 Td (Software Engineer  -  placeholder@example.com  -  example.com) Tj ET
+BT /F1 13 Tf 72 680 Td (Summary) Tj ET
+BT /F2 11 Tf 72 660 Td (This is a placeholder resume shipped with the Ltheme VitePress theme demo.) Tj ET
+BT /F2 11 Tf 72 644 Td (Replace docs/public/resume.pdf with your own CV before deploying your site.) Tj ET
+BT /F1 13 Tf 72 604 Td (Experience) Tj ET
+BT /F2 11 Tf 72 584 Td (Senior Software Engineer, Example Corp \(2022 - Present\)) Tj ET
+BT /F2 11 Tf 72 568 Td (Built and maintained systems where reliability was a hard requirement.) Tj ET
+BT /F2 11 Tf 72 538 Td (Software Engineer, Sample Industries \(2019 - 2022\)) Tj ET
+BT /F2 11 Tf 72 522 Td (Worked across backend services, tooling, and developer experience.) Tj ET
+BT /F1 13 Tf 72 482 Td (Skills) Tj ET
+BT /F2 11 Tf 72 462 Td (TypeScript, Node.js, Vue, PostgreSQL, Docker, CI/CD) Tj ET
+BT /F1 13 Tf 72 422 Td (Education) Tj ET
+BT /F2 11 Tf 72 402 Td (B.Sc. Computer Science, Example University) Tj ET
+endstream
+endobj
+xref
+0 7
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000115 00000 n 
+0000000251 00000 n 
+0000000326 00000 n 
+0000000396 00000 n 
+trailer
+<< /Size 7 /Root 1 0 R >>
+startxref
+1488
+%%EOF

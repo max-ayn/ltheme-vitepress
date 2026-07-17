@@ -1,0 +1,28 @@
+{
+  "name": "ltheme",
+  "version": "0.1.0",
+  "description": "A VitePress theme for writers who want their blog to read like a book.",
+  "type": "module",
+  "license": "MIT",
+  "repository": "github:max-ayn/ltheme-vitepress",
+  "packageManager": "pnpm@11.1.2",
+  "exports": {
+    "./theme": "./src/index.ts",
+    "./theme/*": "./src/theme/*"
+  },
+  "scripts": {
+    "docs:dev": "vitepress dev docs",
+    "docs:build": "vitepress build docs",
+    "docs:preview": "vitepress preview docs"
+  },
+  "devDependencies": {
+    "@types/feather-icons": "^4.29.4",
+    "@types/markdown-it": "^14.1.2",
+    "@types/node": "^26.1.1",
+    "feather-icons": "^4.29.2",
+    "markdown-it": "^14.3.0",
+    "typescript": "^7.0.2",
+    "vitepress": "^1.6.4",
+    "vue": "^3.5.39"
+  }
+}

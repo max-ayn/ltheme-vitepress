@@ -1,0 +1,47 @@
+/* Simple CTAs used on Home/CV pages (kept intentionally low-chrome). */
+.cv-meta {
+    margin-top: 0.75rem;
+    margin-bottom: 0.75rem;
+}
+
+.cta-row {
+    display: flex;
+    flex-flow: row wrap;
+    align-items: baseline;
+    gap: 0.75rem 0.9rem;
+}
+
+article a.cta:link,
+article a.cta:visited {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.4rem;
+    background-image: none;
+    text-shadow: none;
+    background-color: rgba(17, 17, 17, 0.03);
+    border: 1px solid rgba(17, 17, 17, 0.18);
+    border-radius: 4px;
+    padding: 0.25rem 0.55rem;
+    text-decoration: none;
+}
+
+article a.cta .feather {
+    width: 1rem;
+    height: 1rem;
+}
+
+article a.cta:hover,
+article a.cta:focus-visible {
+    background-color: rgba(17, 17, 17, 0.06);
+    border-color: rgba(17, 17, 17, 0.28);
+}
+
+article a.cta:focus-visible {
+    outline: 2px solid rgba(17, 17, 17, 0.55);
+    outline-offset: 3px;
+}
+
+article a.cta.cta-secondary:link,
+article a.cta.cta-secondary:visited {
+    background-color: transparent;
+}

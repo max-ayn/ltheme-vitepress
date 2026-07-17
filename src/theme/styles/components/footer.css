@@ -1,0 +1,13 @@
+.copyright {
+    font-size: 1rem;
+}
+
+@media screen and (max-width: 760px) {
+    .copyright {
+        text-align: center;
+    }
+}
+
+.de-emphasize {
+    color: rgba(17, 17, 17, 0.5);
+}

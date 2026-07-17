@@ -1,0 +1,241 @@
+.home h1 a {
+  text-decoration: underline;
+  text-decoration-color: #333;
+  text-underline-offset: 4px;
+  text-decoration-thickness: 1px;
+}
+
+.writing-meta p {
+  font-variant: small-caps;
+  font-size: 1.1rem;
+  margin: 0;
+}
+
+.writing-meta {
+  padding-top: 1.25rem;
+  padding-bottom: 0.25rem;
+}
+
+.writing-tags {
+  margin-top: 1.4rem;
+  font-size: 1.1rem;
+}
+
+article {
+  width: 60%;
+}
+
+.writing-archive__month {
+  margin-top: 4.25rem;
+  margin-bottom: 1.5rem;
+}
+
+.writing-archive__list {
+  width: 90%;
+  -webkit-padding-start: 6%;
+  -moz-padding-start: 6%;
+}
+
+.writing-archive__item {
+  margin-top: 0.9rem;
+  font-size: 1.6rem;
+  line-height: 2.1rem;
+}
+
+.writing-archive__date {
+  font-size: 1.2rem;
+  color: rgba(17, 17, 17, 0.66);
+}
+
+@media (max-width: 760px) {
+  .writing-archive {
+    width: 100%;
+  }
+
+  article footer {
+    width: 100%;
+  }
+}
+
+section.available {
+    padding-top: 0;
+    padding-bottom: 2rem;
+}
+
+section.available p {
+    padding-top: 1rem;
+    padding-bottom: 1rem;
+    border-top: 1px dashed rgba(17,17,17,0.2);
+    border-bottom: 1px dashed rgba(17,17,17,0.2);
+}
+
+/* Chapter Epigraphs */
+div.epigraph {
+    margin: 5em 0;
+}
+
+div.epigraph > blockquote {
+    margin-top: 3em;
+    margin-bottom: 3em;
+}
+
+div.epigraph > blockquote, div.epigraph > blockquote > p {
+    font-style: italic;
+}
+
+div.epigraph > blockquote > footer {
+    font-style: normal;
+}
+
+blockquote > footer > cite {
+    font-style: italic;
+}
+/* end chapter epigraphs styles */
+
+section > p, section > footer, section > table, section > hr,
+section > div[class^="language-"] {
+    width: 60%;
+}
+
+.page-content > div > div > p,
+.page-content > div > div > footer,
+.page-content > div > div > table,
+.page-content > div > div > hr,
+.page-content > div > div > div[class^="language-"] {
+    width: 60%;
+}
+
+/* Custom `:::writing` container (keeps Tufte widths inside a wrapper). */
+.page-content > div > div > .writing-block {
+    margin-top: 2.5rem;
+    margin-bottom: 2.5rem;
+}
+
+.page-content > div > div > .writing-block > h1,
+.page-content > div > div > .writing-block > h2,
+.page-content > div > div > .writing-block > h3,
+.page-content > div > div > .writing-block > h4,
+.page-content > div > div > .writing-block > h5,
+.page-content > div > div > .writing-block > h6,
+.page-content > div > div > .writing-block > p,
+.page-content > div > div > .writing-block > footer,
+.page-content > div > div > .writing-block > table,
+.page-content > div > div > .writing-block > hr,
+.page-content > div > div > .writing-block > div[class^="language-"] {
+    width: 60%;
+}
+
+.page-content > div > div > .writing-block > p.writing-block__title {
+    margin-top: 0;
+    margin-bottom: 2rem;
+    font-size: 1.1rem;
+    text-transform: uppercase;
+    letter-spacing: 0.06em;
+    color: rgba(17, 17, 17, 0.55);
+}
+
+/* 54 + 6 == 60, to be the same width as paragraph */
+section > ol, section > ul {
+    width: 54%;
+    -webkit-padding-start: 6%;
+    -moz-padding-start: 6%;
+}
+
+.page-content > div > div > ol,
+.page-content > div > div > ul {
+    width: 54%;
+    -webkit-padding-start: 6%;
+    -moz-padding-start: 6%;
+}
+
+.page-content > div > div > .writing-block > ol,
+.page-content > div > div > .writing-block > ul {
+    width: 54%;
+    -webkit-padding-start: 6%;
+    -moz-padding-start: 6%;
+}
+
+div.fullwidth, table.fullwidth {
+    width: 100%;
+}
+
+div.table-wrapper {
+    overflow-x: auto;
+    font-family: "Trebuchet MS", "Gill Sans", "Gill Sans MT", sans-serif;
+}
+
+@media (max-width: 950px) {
+    article {
+        width: 100%;
+    }
+}
+
+@media (max-width: 760px) {
+    hr, section > p, section > footer, section > table,
+    section > div[class^="language-"],
+    .page-content > div > div > p,
+    .page-content > div > div > footer,
+    .page-content > div > div > table,
+    .page-content > div > div > hr,
+    .page-content > div > div > div[class^="language-"] {
+        width: 100%;
+    }
+
+    .page-content > div > div > .writing-block > h1,
+    .page-content > div > div > .writing-block > h2,
+    .page-content > div > div > .writing-block > h3,
+    .page-content > div > div > .writing-block > h4,
+    .page-content > div > div > .writing-block > h5,
+    .page-content > div > div > .writing-block > h6,
+    .page-content > div > div > .writing-block > p,
+    .page-content > div > div > .writing-block > footer,
+    .page-content > div > div > .writing-block > table,
+    .page-content > div > div > .writing-block > hr,
+    .page-content > div > div > .writing-block > div[class^="language-"] {
+        width: 100%;
+    }
+
+    pre.code {
+        width: 97%;
+    }
+
+    section > ol {
+        width: 90%;
+    }
+
+    section > ul {
+        width: 90%;
+    }
+
+    .page-content > div > div > ol,
+    .page-content > div > div > ul {
+        width: 90%;
+    }
+
+    .page-content > div > div > .writing-block > ol,
+    .page-content > div > div > .writing-block > ul {
+        width: 90%;
+    }
+
+    figure {
+        max-width: 90%;
+    }
+
+    figcaption, figure.fullwidth figcaption {
+        margin-right: 0;
+        max-width: none;
+    }
+
+    blockquote {
+        margin-left: 0;
+        margin-right: 0;
+    }
+
+    blockquote p, blockquote footer {
+        width: 100%;
+    }
+
+    div.table-wrapper, table {
+        width: 85%;
+    }
+}
