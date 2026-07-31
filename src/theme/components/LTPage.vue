@@ -5,8 +5,8 @@ const { frontmatter } = useData()
 </script>
 
 <template>
-  <h1>{{ frontmatter.title }}</h1>
-  <p v-html="frontmatter.description" />
+  <h1 v-if="frontmatter.title">{{ frontmatter.title }}</h1>
+  <p v-if="frontmatter.description" v-html="frontmatter.description" />
 
   <article>
     <slot />
