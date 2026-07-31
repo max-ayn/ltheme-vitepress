@@ -25,6 +25,7 @@ export default defineConfigWithTheme<ThemeConfig>({
       { text: "Posts", link: "/posts" },
       { text: "Use me", link: "/use-me" },
       { text: "Contribute", link: "/contribute" },
+      { text: "Changelog", link: "/changelog" },
       { text: "About", link: "/about" },
     ],
     socialLinks: [
