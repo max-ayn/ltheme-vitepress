@@ -16,6 +16,7 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ### Fixed
 
+- Markdown tables are now styled (`table.css`): top and bottom rules, a hairline under the header, padded left-aligned cells.
 - `LTPage.vue` no longer renders an empty `<h1></h1>` and `<p></p>` above the article content on pages without `title`/`description` frontmatter (e.g. `posts.md`).
 
 ## [0.1.0] - 2025-07-15

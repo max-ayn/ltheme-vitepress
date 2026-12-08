@@ -12,7 +12,7 @@ tags:
   - markdown
 ---
 
-Prose carries most of a post, but every so often you need something else on the page: a picture, a clip, someone else's words, a block of code. Here's what each of those looks like in LTheme.
+Prose carries most of a post, but every so often you need something else on the page: a picture, a clip, someone else's words, a table, a block of code. Here's what each of those looks like in LTheme.
 
 ## An image, with a caption
 
@@ -45,6 +45,19 @@ For a vertical/portrait clip, use `.video-wrapper--portrait` instead, which cons
 > <footer>— <cite>Alan Kay</cite></footer>
 
 A blockquote with a `<footer><cite>...</cite></footer>` picks up the theme's right-aligned attribution styling automatically — no extra classes needed.
+
+## A table
+
+A plain Markdown table is all it takes — no wrapper, no class:
+
+| Element | Markup | Extra class |
+|---|---|---|
+| **Image** | `<figure>` + `<figcaption>` | `fullwidth` to break out of the column |
+| **Video** | `<video>` in `.video-wrapper` | `.video-wrapper--portrait` for 9:16 |
+| **Quote** | `>` blockquote + `<footer><cite>` | None |
+| **Code** | Fenced block | None |
+
+Tables follow the same restraint as the rest of the theme: a heavier rule above and below, a hairline under the header, faint lines between rows and no vertical borders. Cells are left-aligned, and the first column never wraps, so short labels stay on one line even on a phone.
 
 ## Some code
 

@@ -1,0 +1,50 @@
+/*
+    Tables, in the spirit of Tufte CSS: a top and a bottom rule,
+    a hairline under the header, no vertical lines.
+*/
+article table {
+  width: 100%;
+  margin: 1.8rem 0;
+  font-size: 1.2rem;
+  line-height: 1.6rem;
+  border-top: 2px solid #111;
+  border-bottom: 2px solid #111;
+  font-variant-numeric: lining-nums tabular-nums;
+}
+
+article thead th {
+  border-bottom: 1px solid #111;
+  font-weight: 600;
+}
+
+article th,
+article td {
+  text-align: left;
+  vertical-align: top;
+  padding: 0.55rem 1.2rem 0.55rem 0;
+}
+
+article th:last-child,
+article td:last-child {
+  padding-right: 0;
+}
+
+article tbody tr + tr td {
+  border-top: 1px solid #ddd;
+}
+
+article tbody td:first-child {
+  white-space: nowrap;
+}
+
+@media (max-width: 760px) {
+  article table {
+    font-size: 1.1rem;
+    line-height: 1.5rem;
+  }
+
+  article th,
+  article td {
+    padding-right: 0.8rem;
+  }
+}
