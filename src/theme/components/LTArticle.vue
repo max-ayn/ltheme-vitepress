@@ -5,16 +5,18 @@ import { useArticle } from '../composables/article'
 const props = defineProps<{
   frontmatter?: Record<string, unknown>
   url?: string
+  /** Heading tag for the title: `h1` on an article page, `h2` in lists such as the home page. */
+  headingTag?: 'h1' | 'h2'
 }>()
 
 const { hasMeta, hasTags, meta, title } = useArticle(() => props.frontmatter)
 </script>
 
 <template>
-  <h1 v-if="title">
+  <component :is="headingTag ?? 'h1'" v-if="title" class="article-title">
     <a v-if="url" :href="withBase(url)">{{ title }}</a>
     <template v-else>{{ title }}</template>
-  </h1>
+  </component>
 
   <div v-if="hasMeta" class="writing-meta" aria-label="Post metadata">
     <p v-if="meta.author.value" class="writing-meta__line writing-meta__author">{{ meta.author.value }}</p>

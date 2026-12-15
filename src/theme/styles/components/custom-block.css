@@ -1,0 +1,55 @@
+.custom-block {
+    --block-color: var(--lt-text-soft);
+    margin: 1.8rem 0;
+    padding: 0.1rem 0 0.1rem 1.4rem;
+    border-left: 2px solid var(--block-color);
+    color: var(--lt-text);
+}
+
+.custom-block.tip,
+.custom-block.note,
+.custom-block.important {
+    --block-color: var(--lt-accent);
+}
+
+.custom-block.warning {
+    --block-color: var(--lt-warning);
+}
+
+.custom-block.danger,
+.custom-block.caution {
+    --block-color: var(--lt-danger);
+}
+
+.custom-block > * {
+    margin-top: 0.5rem;
+    margin-bottom: 0.5rem;
+}
+
+.custom-block p,
+.custom-block ul,
+.custom-block ol {
+    font-size: 1.3rem;
+    line-height: 1.9rem;
+}
+
+.custom-block .custom-block-title,
+.custom-block summary {
+    color: var(--block-color);
+    font-size: 1.3rem;
+    font-style: italic;
+    line-height: 1.6rem;
+}
+
+.custom-block .custom-block-title {
+    margin-bottom: 0;
+    text-transform: lowercase;
+}
+
+.custom-block .custom-block-title::first-letter {
+    text-transform: uppercase;
+}
+
+.custom-block summary {
+    cursor: pointer;
+}

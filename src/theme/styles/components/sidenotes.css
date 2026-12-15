@@ -58,6 +58,23 @@ input.margin-toggle {
     display: none;
 }
 
+/* Tie each number to its note. */
+.sidenote-number {
+    color: var(--lt-accent);
+}
+
+.sidenote:before {
+    color: var(--lt-accent);
+}
+
+.sidenote {
+    transition: color 0.2s ease;
+}
+
+.sidenote-number:hover + .margin-toggle + .sidenote {
+    color: var(--lt-accent);
+}
+
 label.sidenote-number {
     display: inline;
 }
@@ -69,13 +86,29 @@ label.margin-toggle:not(.sidenote-number) {
 @media (max-width: 950px) {
     label.sidenote-number {
         text-decoration: underline;
-        color: #6087dd;
+    }
+
+    /* Hidden from view but still focusable, so notes open with Tab + Space. */
+    input.margin-toggle {
+        display: inline-block;
+        position: absolute;
+        width: 1px;
+        height: 1px;
+        margin: 0;
+        opacity: 0;
+        pointer-events: none;
+    }
+
+    label:has(+ input.margin-toggle:focus-visible) {
+        outline: 2px solid var(--lt-accent);
+        outline-offset: 3px;
+        border-radius: 2px;
     }
 
     label.margin-toggle:not(.sidenote-number) {
         display: inline;
         font-size: 1.2rem;
-        color: #6087dd;
+        color: var(--lt-accent);
         vertical-align: super;
         margin-left: -4px;
         text-decoration: underline;
@@ -89,10 +122,12 @@ label.margin-toggle:not(.sidenote-number) {
     .margin-toggle:checked + .marginnote {
         display: block;
         float: left;
-        left: 1rem;
+        left: 0;
         clear: both;
         width: 95%;
         margin: 1rem 2.5%;
+        padding-left: 1rem;
+        border-left: 2px solid var(--lt-accent);
         vertical-align: baseline;
         position: relative;
         -moz-user-select: text;

@@ -5,6 +5,11 @@ main {
     flex-direction: column;
 }
 
+/* Target of the skip link: focused by script or link only. */
+main:focus {
+    outline: none;
+}
+
 main > footer.copyright {
     margin-top: auto;
 }
@@ -54,7 +59,7 @@ main > footer.copyright {
 .main-layout {
     width: 100%;
     min-height: 100vh;
-    padding-top: 8rem;
+    padding-top: var(--lt-page-top);
     padding-bottom: 2rem;
     display: flex;
     gap: 6rem;
@@ -77,8 +82,8 @@ main > footer.copyright {
     top: 1rem;
     width: auto;
     height: auto;
-    background: #111;
-    color: #fffff8;
+    background: var(--lt-text);
+    color: var(--lt-bg);
     padding: 0.5rem 0.75rem;
     z-index: 1000;
 }

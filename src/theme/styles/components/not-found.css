@@ -12,7 +12,7 @@
 .not-found__code {
   font-size: 1.2rem;
   letter-spacing: 0.1em;
-  color: rgba(17, 17, 17, 0.55);
+  color: var(--lt-text-soft);
 }
 
 .not-found__title {
@@ -22,7 +22,7 @@
 .not-found__divider {
   width: 4rem;
   border: 0;
-  border-top: 1px solid rgba(17, 17, 17, 0.3);
+  border-top: 1px solid var(--lt-rule);
   margin: 1.75rem 0;
 }
 
@@ -37,6 +37,6 @@
 
 .not-found__action a {
   text-decoration: underline;
-  text-decoration-color: #333;
+  text-decoration-color: var(--lt-link-rule);
   text-underline-offset: 4px;
 }

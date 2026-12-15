@@ -1,4 +1,5 @@
 <script setup lang="ts">
+import { useData } from 'vitepress'
 import { useSidebar } from '../composables/sidebar'
 import LTIcon from './LTIcon.vue'
 
@@ -10,17 +11,18 @@ const {
   isExternal,
   resolveHref,
 } = useSidebar()
+
+const { site } = useData()
 </script>
 
 <template>
   <aside class="sidebar">
     <div class="logo">
       <a v-if="avatarSrc" class="brand" :href="resolveHref('/')" aria-label="Go to home page">
-        <img class="profile-avatar" :src="avatarSrc" alt="avatar" width="140" height="140">
+        <img class="profile-avatar" :src="avatarSrc" :alt="site.title" width="140" height="140">
       </a>
       <slot name="sidebar-badge" />
     </div>
-
 
     <nav class="main-menu" aria-label="Primary navigation">
       <ul>
@@ -42,13 +44,15 @@ const {
       </ul>
     </nav>
 
-    <ul class="social" v-if="socialLinks.length > 0" aria-label="Social links">
-      <li v-for="item in socialLinks" :key="item.link">
-        <a :href="resolveHref(item.link)" :aria-label="item.ariaLabel ?? item.icon"
-          :target="isExternal(item.link) ? '_blank' : undefined" :download="item.download">
-          <LTIcon :name="item.icon" />
-        </a>
-      </li>
-    </ul>
+    <div class="sidebar-tools">
+      <ul class="social" v-if="socialLinks.length > 0" aria-label="Social links">
+        <li v-for="item in socialLinks" :key="item.link">
+          <a :href="resolveHref(item.link)" :aria-label="item.ariaLabel ?? item.icon"
+            :target="isExternal(item.link) ? '_blank' : undefined" :download="item.download">
+            <LTIcon :name="item.icon" />
+          </a>
+        </li>
+      </ul>
+    </div>
   </aside>
 </template>

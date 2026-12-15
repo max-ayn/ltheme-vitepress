@@ -16,10 +16,8 @@ article a.cta:visited {
     display: inline-flex;
     align-items: center;
     gap: 0.4rem;
-    background-image: none;
-    text-shadow: none;
-    background-color: rgba(17, 17, 17, 0.03);
-    border: 1px solid rgba(17, 17, 17, 0.18);
+    background-color: var(--lt-bg-soft);
+    border: 1px solid var(--lt-rule);
     border-radius: 4px;
     padding: 0.25rem 0.55rem;
     text-decoration: none;
@@ -32,13 +30,8 @@ article a.cta .feather {
 
 article a.cta:hover,
 article a.cta:focus-visible {
-    background-color: rgba(17, 17, 17, 0.06);
-    border-color: rgba(17, 17, 17, 0.28);
-}
-
-article a.cta:focus-visible {
-    outline: 2px solid rgba(17, 17, 17, 0.55);
-    outline-offset: 3px;
+    color: inherit;
+    border-color: var(--lt-link-rule);
 }
 
 article a.cta.cta-secondary:link,

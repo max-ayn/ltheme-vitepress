@@ -4,6 +4,12 @@ type StateBlock = MarkdownIt.StateBlock;
 type StateInline = MarkdownIt.StateInline;
 type Token = MarkdownIt.Token;
 
+function hashText(text: string): string {
+  let hash = 0;
+  for (const char of text) hash = (hash * 31 + char.codePointAt(0)!) >>> 0;
+  return hash.toString(36);
+}
+
 export function tufteSidenotePlugin(md: MarkdownIt): void {
   md.inline.ruler.after("emphasis", "tufte-sidenote", (state: StateInline, silent: boolean) => {
     const start = state.pos;
@@ -51,10 +57,11 @@ export function tufteSidenotePlugin(md: MarkdownIt): void {
     const currentId = (state.__tufteSidenoteId ?? 0) + 1;
     state.__tufteSidenoteId = currentId;
 
-    const sidenoteId = `sn-${currentId}`;
+    // The home page shows several posts at once, so the number alone is not unique.
+    const sidenoteId = `sn-${hashText(tokens[index].content)}-${currentId}`;
     const content = md.renderInline(tokens[index].content, env);
 
-    return `<label for="${sidenoteId}" class="margin-toggle sidenote-number"></label><input type="checkbox" id="${sidenoteId}" class="margin-toggle"><span class="sidenote">${content}</span>`;
+    return `<label for="${sidenoteId}" class="margin-toggle sidenote-number"></label><input type="checkbox" id="${sidenoteId}" class="margin-toggle" aria-label="Show note ${currentId}"><span class="sidenote">${content}</span>`;
   };
 }
 

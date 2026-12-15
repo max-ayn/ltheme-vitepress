@@ -1,0 +1,22 @@
+/*
+    Design tokens. Every color in the theme comes from here: override any of
+    these from your own stylesheet to re-skin the site.
+*/
+:root {
+    color-scheme: light;
+
+    --lt-bg: #fffff8;
+    --lt-bg-soft: #f5f5ec;
+    --lt-text: #111;
+    --lt-text-soft: #5f5e57;
+    --lt-rule: #deddd2;
+    --lt-rule-strong: #111;
+    --lt-link-rule: #8f8d83;
+    --lt-accent: #2f5f9e;
+    --lt-warning: #8a5a00;
+    --lt-danger: #a8322a;
+    --lt-selection: #cfe0f6;
+
+    --lt-title-size: clamp(2.5rem, 1.9rem + 2.2vw, 3.2rem);
+    --lt-page-top: clamp(3rem, 11vh, 8rem);
+}

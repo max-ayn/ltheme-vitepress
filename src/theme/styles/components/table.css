@@ -7,13 +7,13 @@ article table {
   margin: 1.8rem 0;
   font-size: 1.2rem;
   line-height: 1.6rem;
-  border-top: 2px solid #111;
-  border-bottom: 2px solid #111;
+  border-top: 2px solid var(--lt-rule-strong);
+  border-bottom: 2px solid var(--lt-rule-strong);
   font-variant-numeric: lining-nums tabular-nums;
 }
 
 article thead th {
-  border-bottom: 1px solid #111;
+  border-bottom: 1px solid var(--lt-rule-strong);
   font-weight: 600;
 }
 
@@ -30,7 +30,7 @@ article td:last-child {
 }
 
 article tbody tr + tr td {
-  border-top: 1px solid #ddd;
+  border-top: 1px solid var(--lt-rule);
 }
 
 article tbody td:first-child {
@@ -38,7 +38,10 @@ article tbody td:first-child {
 }
 
 @media (max-width: 760px) {
+  /* Wide tables scroll on their own instead of being cut off. */
   article table {
+    display: block;
+    overflow-x: auto;
     font-size: 1.1rem;
     line-height: 1.5rem;
   }

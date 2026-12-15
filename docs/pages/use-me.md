@@ -51,6 +51,19 @@ import Theme from "ltheme/theme";
 export default Theme;
 ```
 
+## Change the colors
+
+Every color is a CSS variable. Override the ones you want in your own stylesheet, imported after the theme:
+
+```css
+:root {
+  --lt-bg: #ffffff;
+  --lt-accent: #7a3e9d;
+}
+```
+
+The full list is in `src/theme/styles/tokens.css`.
+
 ## Write sidenotes
 
 `tufteSidenotePlugin` adds a `^[...]` inline syntax. Anywhere in a paragraph:
@@ -58,6 +71,10 @@ export default Theme;
 ```md
 Regular text^[This becomes a margin note on desktop, and a tap-to-expand note on mobile.] continues here.
 ```
+
+Which renders like this:
+
+Regular text^[This becomes a margin note on desktop, and a tap-to-expand note on mobile.] continues here.
 
 ## Pull a passage out of the flow
 
